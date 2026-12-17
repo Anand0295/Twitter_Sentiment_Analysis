@@ -64,4 +64,4 @@ This dataset is ideal for beginners learning NLP and text classification as well
 
 ## Live App
 
-- **Live App:** `[Add your deployed Streamlit / Web App URL here]`
+- **Live App:** `[https://twittersentimentanalysis-hmdryrrvcgquvrmzju3ezy.streamlit.app]`
